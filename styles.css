@@ -1,64 +1,47 @@
-*{margin: 0 auto;padding: 0;}
-header{border: solid black  ; width: 1200px; margin-top: 30px; height: 110px;}
-.logo{ width: 500px; height: 30px; text-align: center; background-color:  left;}
-main{border: solid blue;  width: 1200px; height: 400px; margin: auto; }
-section{border: solid orange; width: 1200px; height: 400px;}
-.caja{ width: 300px; height: 150px; border: solid black; float: left; margin: 25px; margin-left: 45px; margin-right: 45px; margin-bottom: 30px; }
-footer{border: solid black; width:  1200px; height: 60px;}
-li{display: inline; margin-left: 20px; margin-right: 20px;}
-a:link{color:green}
-a:visited{color:red}
-a:active{color:yellow}
-
-
-ul{text-align: center;margin-top: 35px; width: 600px;}
-h2{ text-align: center; margin: 90px; padding-top : 40px; color: blue;}
-
-.caja2{
-background-color:pink;
-height: 300px;
-width: 400px;
-float: left;
- margin-left: 150px;
-margin-top: 50px;
-
-}
-.caja2:hover{background-color: red;}
-
-.caja3{
-
-background-color:pink;
-height: 300px;
-width: 400px;
-float: left;
-margin-left: 100px;
-margin-top: 50px;
-color: blue;
-overflow: scroll;
-}
-.caja3:hover{background-color: red;}
-
-footer{
-height: 60px;
-width: 1200px;
-border-color: black; border-width: 4px; border-style: solid;
+*{
+padding: 0;
+margin: 0 auto;
 }
 
 
-.xd{
-height: 40px;
-width: 600px;
-border-color: orange; border-width: 2px; border-style: solid;
-overflow: scroll;
-text-align: center;
+
+h1{
+color:yellow
+}
+
+
+
+h3{
+color:blueviolet
 }
 
 
 
 
+body{
+background-image:url(img/U\ kno\ da\ wae_\ -\ Funny.jpg) ;
+background-size: cover ;
+
+}
+
+
+.caja1{
+border: solid pink ;
+width: 900px ;
+height:  200px  ;
+margin-left: 500px; background-color: rgba(0, 60, 255, 0.295);
+margin-top: 70px; 
+}
 
 
 
+li{
+font-size: 50px;
+margin: 60px;
+list-style: none;
+font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+a:visited {color: green;
 
 
-
+}

@@ -1,0 +1,46 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+main{
+display: flex;
+justify-content: center;
+margin-top: 100px ;
+}
+div{
+width: 200px;
+height: 200px;
+}
+.d1{
+background-color: orange
+}
+.d2{
+background-color:yellow ;
+}
+.d3{
+background-color:aqua ;
+}
+.d4{
+background-color:blue ;
+}
+.d5{
+background-color:darkblue;
+}
+.d6{
+background-color:midnightblue;
+}
+ul{
+text-align: center;
+margin-top: 30px;
+}
+li{
+margin: 20px;
+display: inline;
+}
+a:link{color: greenyellow;
+}
+a:visited{ color: purple;}
+a:active{ color: red;}
+
+

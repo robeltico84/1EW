@@ -27,10 +27,11 @@ background-size: cover ;
 
 .caja1{
 border: solid pink ;
-width: 900px ;
-height:  500px  ;
-margin-left: 500px; background-color: rgba(0, 60, 255, 0.295);
-margin-top: 70px; 
+display: flex;
+flex-direction: column;
+background-color: rgba(0, 60, 255, 0.295);
+width: 60vw;
+
 }
 
 
